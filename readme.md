@@ -5,19 +5,19 @@
 This project is a starter template for .NET applications following Clean Architecture principles. It provides a robust and modular structure clearly separating the domain, application, infrastructure, and API layers.
 
 ## Project Structure
-
-boilerplate_dotnet/ (Dossier racine)
+```bash
+boilerplate_dotnet/ (Root directory)
 │
-├── boilerplate_dotnet.sln (Fichier solution qui lie tout)
+├── boilerplate_dotnet.sln (Solution file)
 │
-├── boilerplate_dotnet.Domain/          <-- COUCHE 1 : LE CŒUR (N'importe rien)
+├── boilerplate_dotnet.Domain/          <-- LAYER 1: THE CORE (Imports nothing)
 │   ├── Entities/
 │   │   └── User.cs
 │   ├── Interfaces/
 │   │   └── IUserRepository.cs
 │   └── ValueObjects/
 │
-├── boilerplate_dotnet.Application/     <-- COUCHE 2 : LES RÈGLES (Importe Domain)
+├── boilerplate_dotnet.Application/     <-- LAYER 2: THE RULES (Imports Domain)
 │   ├── UseCases/
 │   │   └── CreateUser/
 │   │       ├── CreateUserRequest.cs
@@ -27,19 +27,20 @@ boilerplate_dotnet/ (Dossier racine)
 │   └── Mappers/
 │       └── UserMapper.cs
 │
-├── boilerplate_dotnet.Infrastructure/  <-- COUCHE 3 : LA TECHNIQUE (Importe Application)
+├── boilerplate_dotnet.Infrastructure/  <-- LAYER 3: THE TECH (Imports Application)
 │   ├── Persistence/
 │   │   ├── AppDbContext.cs
 │   │   └── Repositories/
-│   │       └── SqlUserRepository.cs    (Implémente IUserRepository)
+│   │       └── SqlUserRepository.cs    (Implements IUserRepository)
 │   └── ExternalServices/
 │       └── EmailService.cs
 │
-└── boilerplate_dotnet.Api/             <-- COUCHE 4 : L'ENTRÉE (Importe Application & Infra)
-    ├── Controllers/
+└── boilerplate_dotnet.Api/             <-- LAYER 4: THE ENTRY (Imports Application & Infra)
+    ├── Controllers/    
     │   └── UsersController.cs
-    ├── Program.cs                      (Le câblage / Injection de dépendances)
-    └── appsettings.json                (Ta config : chaine de connexion BDD)
+    ├── Program.cs                      (Wiring / Dependency Injection)
+    └── appsettings.json                (Config: DB connection string)
+```
 
 ## Getting Started
 
