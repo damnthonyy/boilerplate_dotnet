@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="boilerplate_dotnet.Api/boilerplate_dotnet.Api.csproj" />
+  <Project Path="boilerplate_dotnet.Application/boilerplate_dotnet.Application.csproj" />
+  <Project Path="boilerplate_dotnet.Domain/boilerplate_dotnet.Domain.csproj" />
+  <Project Path="boilerplate_dotnet.Infrastructure/boilerplate_dotnet.Infrastructure.csproj" />
+</Solution>
