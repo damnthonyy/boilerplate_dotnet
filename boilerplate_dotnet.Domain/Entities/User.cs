@@ -23,4 +23,10 @@ public class User
         CreatedAt = DateTime.Now;
         UpdatedAt = DateTime.Now;
     }
+
+    public void Update(string username)
+    {
+        Username = username;
+        UpdatedAt = DateTime.Now;
+    }
 }

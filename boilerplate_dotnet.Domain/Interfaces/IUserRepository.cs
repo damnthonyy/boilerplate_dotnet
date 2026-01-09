@@ -5,8 +5,8 @@ namespace boilerplate_dotnet.Domain.Interfaces;
 public interface IUserRepository
 {
     Task<bool> ExistByEmailAsync(string email);
+    Task<User?> GetByIdAsync(Guid id);
     Task AddAsync(User user);
-    Task<User> CreateUserAsync(User user);
-    Task<User> UpdateUserAsync(int id, User user);
-    Task<User> DeleteUserAsync(int id);
+    Task UpdateAsync(User user);
+    Task DeleteAsync(User user);
 }
